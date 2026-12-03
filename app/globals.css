@@ -93,6 +93,107 @@
   }
 }
 
+/*
+  Long-form text for The Touchpoint issues (rendered from Markdown).
+  Uses the same tokens as the rest of the site: ink text, cobalt links, two fonts.
+*/
+@layer components {
+  .touchpoint-prose {
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: var(--color-ink);
+  }
+
+  .touchpoint-prose > * + * {
+    margin-top: 1.1em;
+  }
+
+  .touchpoint-prose h2 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    font-size: 2rem;
+    margin-top: 2.5em;
+    padding-top: 1.25em;
+    border-top: var(--border-block) solid var(--color-ink);
+  }
+
+  .touchpoint-prose > h2:first-child {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .touchpoint-prose h3 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    font-size: 1.5rem;
+    margin-top: 2em;
+  }
+
+  .touchpoint-prose h2 + h3,
+  .touchpoint-prose h2 + p {
+    margin-top: 0.75em;
+  }
+
+  .touchpoint-prose a {
+    color: var(--color-cobalt);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+
+  .touchpoint-prose a:hover {
+    color: var(--color-cobalt-deep);
+    text-decoration-thickness: 2px;
+  }
+
+  .touchpoint-prose strong {
+    font-weight: 700;
+  }
+
+  .touchpoint-prose ul,
+  .touchpoint-prose ol {
+    padding-left: 1.4em;
+  }
+
+  .touchpoint-prose ul {
+    list-style: disc;
+  }
+
+  .touchpoint-prose ol {
+    list-style: decimal;
+  }
+
+  .touchpoint-prose li + li {
+    margin-top: 0.5em;
+  }
+
+  .touchpoint-prose li::marker {
+    color: var(--color-cobalt);
+  }
+
+  .touchpoint-prose blockquote {
+    border-left: 6px solid var(--color-cobalt);
+    padding: 0.25em 0 0.25em 1em;
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    font-size: 1.5rem;
+    line-height: 1.25;
+  }
+
+  .touchpoint-prose hr {
+    border: none;
+    border-top: 2px solid var(--color-cobalt-light);
+    margin: 2.5em 0;
+  }
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
